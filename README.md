@@ -199,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/nikhilwadh/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/nikhilwadh/DSA/tree/master/0013-roman-to-integer) |
+| [0231-power-of-two](https://github.com/nikhilwadh/DSA/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/nikhilwadh/DSA/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/nikhilwadh/DSA/tree/master/0264-ugly-number-ii) |
 | [0313-super-ugly-number](https://github.com/nikhilwadh/DSA/tree/master/0313-super-ugly-number) |
@@ -388,4 +389,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/nikhilwadh/DSA/tree/master/0797-all-paths-from-source-to-target) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/nikhilwadh/DSA/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/nikhilwadh/DSA/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
